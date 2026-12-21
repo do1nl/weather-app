@@ -1,3 +1,15 @@
+type DailyUnits = {
+    time: string;
+    temperature_2m_max: string;
+    temperature_2m_min: string;
+};
+
+type DailyWeather = {
+    time: string[];
+    temperature_2m_max: number[];
+    temperature_2m_min: number[];
+};
+
 export interface WeatherData {
     latitude: number;
     longitude: number;
@@ -16,4 +28,7 @@ export interface WeatherData {
         interval: number;
         temperature_2m: number;
     };
+
+    daily_units: DailyUnits;
+    daily: DailyWeather;
 }
