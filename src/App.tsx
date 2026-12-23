@@ -1,24 +1,36 @@
 import { useEffect, useState } from "react"
 import { getWeather } from "./api"
+import DailyForcast from "./components/DailyForcast";
+import type { WeatherData } from "./types";
+import HourlyForcast from "./components/HourlyForcast";
+import CurrentForcast from "./components/CurrentForcast";
+import AdditionalForcast from "./components/AdditionalForcast";
 
 function App() {
-  const [temperature, setTemperature] = useState<number | null>(null);
+  const [weatherData, setWeatherData] = useState<WeatherData | null>(null);
 
   useEffect(() => {
     async function fetchWeather() {
-      const weather = await getWeather(50,50);
-      console.log(weather)
-      setTemperature(weather.current.temperature_2m)
+      const weather = await getWeather(53,-1);
+      setWeatherData(weather)
     }
 
     fetchWeather()
   }, [])
-
-  console.log(temperature)
+ 
+  console.log(weatherData)
 
   return (
-    <div>
-      {temperature}
+    <div className="flex flex-col gap-8 overflow-x-hidden">
+      {weatherData && (
+        <>
+          <CurrentForcast weatherData={weatherData} />
+          <HourlyForcast weatherData={weatherData}/> 
+          <DailyForcast weatherData={weatherData} />
+          <AdditionalForcast weatherData={weatherData} />
+        </>
+      )}
+      
     </div>
   )
 }
