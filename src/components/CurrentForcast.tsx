@@ -1,6 +1,6 @@
 import type { Coords, WeatherData } from '../types'
 import Card from './Card'
-import { getWeatherCondition, isRaining } from '../utilities/weather'
+import { getWeatherCondition } from '../utilities/weather'
 import { LuSun, LuMoon } from "react-icons/lu";
 import { WiHumidity } from "react-icons/wi";
 
