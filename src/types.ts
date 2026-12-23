@@ -61,7 +61,7 @@ type CurrentWeather = {
   showers: number;
 };
 
-export interface WeatherData {
+export type WeatherData = {
     latitude: number;
     longitude: number;
     generationtime_ms: number;
@@ -77,4 +77,9 @@ export interface WeatherData {
 
     hourly_units: HourlyUnits;
     hourly: HourlyWeather;
+}
+
+export type Coords = {
+    lat: number;
+    lon: number
 }
