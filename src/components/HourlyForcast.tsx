@@ -1,9 +1,10 @@
-import type { WeatherData } from "../types"
+import type { Coords, WeatherData } from "../types"
 import { getWeatherCondition } from "../utilities/weather"
 import Card from "./Card"
 
 type HourlyForcastProps = {
-  weatherData: WeatherData
+  weatherData: WeatherData;
+  coords: Coords
 }
 
 type HourlyData = {

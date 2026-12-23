@@ -1,11 +1,12 @@
-import type { WeatherData } from '../types'
+import type { Coords, WeatherData } from '../types'
 import Card from './Card'
 import { getWeatherCondition, isRaining } from '../utilities/weather'
 import { LuSun, LuMoon } from "react-icons/lu";
 import { WiHumidity } from "react-icons/wi";
 
 type Props = {
-  weatherData: WeatherData
+  weatherData: WeatherData;
+  coords: Coords
 }
 
 export default function CurrentForcast({weatherData}: Props) {
