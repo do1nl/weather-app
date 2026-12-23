@@ -1,8 +1,9 @@
-import type { WeatherData } from "../types"
+import type { Coords, WeatherData } from "../types"
 import Card from "./Card"
 
 type AdditionalForcastProps = {
-  weatherData: WeatherData
+  weatherData: WeatherData;
+  coords: Coords
 }
 
 export default function AdditionalForcast({weatherData}: AdditionalForcastProps) {
