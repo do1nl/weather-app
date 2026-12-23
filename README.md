@@ -24,4 +24,4 @@ Map from [Leaflet](https://leafletjs.com/)
 
 ## View here
 
-Weather App https://example.com/
+Weather App https://weather-app-2qx.pages.dev/
