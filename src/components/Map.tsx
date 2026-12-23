@@ -24,7 +24,7 @@ export default function Map({ coords, onMapClick }: Props) {
   const {lat, lon} = coords
 
   return (
-    <MapContainer center={[lat,lon]} zoom={5} style={{ width: "1000px", height: "500px" }}>
+    <MapContainer center={[lat,lon]} zoom={5} style={{ width: "1000px", height: "500px", margin: "0 auto"}}>
       <MapClick onMapClick={onMapClick}/>
       <TileLayer
         attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
