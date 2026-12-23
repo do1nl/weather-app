@@ -20,7 +20,6 @@ export default function CurrentForcast({weatherData}: Props) {
   const time = d.toLocaleTimeString(undefined, { hour: "2-digit", minute: "2-digit", hour12: true })
 
   const timeOfDay = (currentWeather.is_day === 0) ? "Night" : "Day"
-  const raining = isRaining(currentWeather.weather_code)
 
   return (
     <Card title={"Current Weather"}>
